@@ -3,6 +3,7 @@ This notebook introduces the basic concepts of **search algorithms** and **metah
 
 ## Travelling Salesman Problem
 Can you design a search algorithm to help solve this problem?
+
 A delivery driver must:
 - Visit every city exactly once.
 - Return to the starting city.
