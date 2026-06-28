@@ -17,7 +17,7 @@ A delivery driver must:
 - Implement Hill Climbing.
 - Compare the performance of the algorithms.
 
-## Exercise 1 – Random Search
+## Exercise 1a – Random Search
 Your task is to complete the random_search_solution() function.
 ### Algorithm
 - Generate a random route.
@@ -26,7 +26,7 @@ Your task is to complete the random_search_solution() function.
 - If it is better, keep it.
 - Repeat many times.
 
-## Exercise 2 – Hill Climbing
+## Exercise 1b – Hill Climbing
 Your task is to complete the hill_climbing_solution() function.
 ### Algorithm
 - Start with one random route.
