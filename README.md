@@ -17,7 +17,7 @@ A delivery driver must:
 - Compare the performance of the algorithms.
 
 ## Exercise 1a – Random Search
-Your task is to complete the random_search_solution() function.
+The task is to complete the random_search_solution() function.
 ### Algorithm
 - Generate a random route.
 - Calculate its total distance.
@@ -26,7 +26,7 @@ Your task is to complete the random_search_solution() function.
 - Repeat many times.
 
 ## Exercise 1b – Hill Climbing
-Your task is to complete the hill_climbing_solution() function.
+The task is to complete the hill_climbing_solution() function.
 ### Algorithm
 - Start with one random route.
 - Create a neighbouring route by making a small change.
