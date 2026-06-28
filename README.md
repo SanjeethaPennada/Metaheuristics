@@ -6,7 +6,6 @@ Can you design a search algorithm to help solve this problem?
 
 A delivery driver must:
 - Visit every city exactly once.
-- Return to the starting city.
 - Find the shortest possible route. 
 
 ## What you will do? 
